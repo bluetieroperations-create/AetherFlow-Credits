@@ -1,0 +1,13 @@
+﻿# Runtime data — never commit (contains API keys + transaction history)
+aetherflow_agents.json
+aetherflow_transactions.log
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+.venv/
+venv/
